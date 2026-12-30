@@ -1,1 +1,1 @@
-ghcr.io/quantumweavedev26/qwai_os@sha256:cfb8215f8aca29e7ce04ebff98a38a0b75b296adf32b790246ad302f2bb1ff7e
+ghcr.io/quantumweavedev26/qwai_os@sha256:2c4f31fe1fc973f2fa044f4020db5ad3d0cff3e036f79ace795ed70af45fc637
